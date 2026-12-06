@@ -1,7 +1,7 @@
 **Hey, I'm Mridul 👋**
 
-**🚀 Aspiring Developer | Tech Enthusiast | Lifelong Learner
-**
+**🚀 Aspiring Developer | Tech Enthusiast | Lifelong Learner**
+
 
 I'm a student exploring the world of technology, programming, and computer science.
 I enjoy learning how things work, experimenting with new technologies, and turning ideas into projects.
